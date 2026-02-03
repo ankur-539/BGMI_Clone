@@ -1,0 +1,39 @@
+.page-3{
+    height: 37vh;
+    margin-top: 11vh;
+    background-image: url("https://www.battlegroundsmobileindia.com/common/img/bbs/top_visual.jpg");
+}
+.page-3-1{
+    height: 180vh;
+    margin-top: 0;
+    background-color: #f9f9f9;
+    background-image: none;
+}
+select{
+    width: 12vw;
+    height: 6vh;
+    color: #333333be;
+    border: 1px solid #33333362;
+    border-radius: 3px;
+    padding: 3px;
+}
+select option{
+    color: #3333338a;
+}
+.page-3-1 #three{
+    height: 10vh;
+    width: 30vw;
+    font-size: 14px;
+    color: #333333be;
+    cursor: pointer;
+}
+.page-3-1 #three p:nth-child(2){
+    border-bottom: 2px solid black;
+}
+.page-3-1 #three p:hover{
+    color: #333333;
+    border-bottom: 2px solid black;
+}
+.page-3-1 #three p:nth-child(1),.page-3-1 #three p:nth-child(12){
+    border: none;
+}

@@ -1,0 +1,42 @@
+
+.bg{
+    height: 84vh;
+    width: 100%;
+    background-image: url("https://www.battlegroundsmobileindia.com/common/img/redeem/bg_redeem.jpg");
+}
+.rdm-card{
+    height: 71vh;
+    width: 30vw;
+    position: absolute;
+    top: 12vh;
+    background-color: #ffffff;
+    flex-direction: column;
+}
+.rdm-card div{
+    height: 10vh;
+    width: 24vw;
+    margin: 10px;
+    align-content: center;
+}
+#vrfy{
+    width: 13vw;
+    align-self:first baseline;
+    margin-left: 3vw;
+}
+.rdm-card p{
+    color: #333333;
+}
+#big{
+    font-size: 40px;
+}
+input{
+    width: 100%;
+    height: 6vh;
+    padding: 10px;
+    border: 1px solid #333333;
+    font-size: 11px;
+}
+#button{
+    background-color: #ECA800;
+    border: none;
+}

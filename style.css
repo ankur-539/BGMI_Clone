@@ -1,0 +1,363 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.row{
+    min-height: 10vh;
+    max-height: fit-content;
+    width: 100%;
+    border: 1px solid black;
+    align-items: center;
+}
+.navbar{
+    height: 11vh;
+    display: flex; 
+    background-color: #000000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000; 
+}
+.navbar section{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.flex-align{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#logo{
+    height: 10vh;
+    width: 150px;
+    border: 1px solid black;
+    overflow: hidden;
+    margin: 5px;
+    cursor: pointer;
+}
+#logo>img{
+    padding-top: 10px;
+    height: 180px;
+}
+.navbar #nav-left a{
+    text-decoration: none;
+    color: #ffffff80;
+    font-weight: lighter !important;
+}
+.navbar #nav-left a:hover{
+    color: #ffffff;
+    transition: all 0.2s ease-in-out;
+}
+#home{
+    color: #F2A900 !important;
+}
+.navbar #nav-right a{
+    text-decoration: none;
+    color: #333333;
+}
+.navbar #nav-right i{
+    color: #ffffff;
+    font-size: large;
+    cursor: pointer;
+}
+.navbar #nav-right i:hover{
+    color: #F2A900;
+}
+#nav-left>a{
+    margin: 15px;
+}
+#nav-left{
+    flex: 5;
+}
+#nav-right{
+    flex: 4;
+}
+.dwn-btn{
+    height: 100%;
+    width: 160px;
+    border-left: 1px solid black;
+    display: flex;
+    align-items: center;
+    margin: 0px;
+    background-color: #ECA800;
+}
+.dwn-btn:hover{
+    background-color: #da9203;
+}
+.dwn-btn>a{
+    color: #333333;
+}
+/************ END NAVBAR *************/
+.bg-img-fit{
+    background-size: cover;
+    background-position: center;
+}
+.page-1{
+    height: 100vh;
+    width: 100%;
+    margin-top: 11vh;  
+    background-image: url("https://www.battlegroundsmobileindia.com/common/img_web/img_(1)1.png");
+    display: flex;
+    color: #ffffff;
+}
+.box{
+    margin-top: 15vh;
+    margin-left: 6vw;
+    height: 70vh;
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.child-box{
+    height: 33vh;
+    width: 49vw;
+}
+.child-box>p{
+    font-size: 100px;
+    color: #ffffff;
+    align-items: center;
+}
+.inner-child{
+    flex: 1;
+    height: 10vh;
+    width: 26vw;
+    text-align: center;
+    margin-left: 3px;
+}
+pre{
+    height: 10vh;
+    width: 26vw;
+}
+pre a{
+    text-decoration: none;
+    color: #000000;
+    height: 8vh;
+    width: 26vw;
+    border-radius: 10px;  
+}
+#dwn-btn-1{
+    background-color: #BE4F0D;
+}
+#dwn-btn-2{
+    background-color: #ECA800;
+}
+.box-2{
+    display: flex;
+    height: 60px;
+    width: 400px;
+}
+.xyz{
+    height: 60px;
+    width: 195px;
+    background-color: #000000;
+    border: 1px solid #ffffff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.xyz section span:nth-child(1){
+    font-size: 17px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+ }
+.xyz section span:nth-child(2){
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+ }
+.xyz section{
+    display: flex;
+    flex-direction: column;
+    margin: 5px;
+    color: #ffffff;
+}
+/***********Complete First page***********/
+.page-2{
+    height: 100vh;
+    width: 100%;
+    background-image: url("https://www.battlegroundsmobileindia.com/common/img/main/videot_bg.jpg");
+    flex-direction: column;
+}
+.page-2 #one{
+    height: 10vh;
+    width: 70vw;
+    font-size: 40PX;
+    color: #333333;
+    display: flex;
+    align-items: center;
+}
+.page-2 #two{
+    height: 75vh;
+    width: 70vw;
+}
+/********** Complete Second page **********/
+.page-3{
+    height: 90vh;
+    width: 100%;
+    background-image: url("https://www.battlegroundsmobileindia.com/common/img/main/news_bg.jpg");
+    flex-direction: column;
+}
+.page-3>#one{
+    height: 10vh;
+    width: 70vw;
+    font-size: 40PX;
+    color: #333333;
+    display: flex;
+    align-items: center;
+}
+.page-3>#two{
+    height: 50vh;
+    width: 70vw;
+    display: flex;
+    align-items: center;
+}
+.page-3>#three{
+    height: 10vh;
+    width: 70vw;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+}
+.page-3>#three>a{
+    text-decoration: none;
+    color: #6e6d6d;
+    height: 46px;
+    width: 180px;
+    border: 2px solid #6e6d6d7e;
+    text-align: center;
+    align-content: center;  
+}
+.page-3>#three>a:hover{
+    color: #000000b0;
+    border-color: #000000;
+}
+.card{
+    height: 40vh;
+    width: 22vw;
+    overflow: hidden;
+    background-color: #ffffff;
+    cursor: pointer;
+}
+.card p{
+    margin: 10px;
+    font-family:'Times New Roman', Times, serif;
+}
+.card img{
+    height: 25vh;
+    width: 22vw;
+}
+.card img:hover{
+    filter: brightness(1.6);
+}
+/************ Complete Third page ************/
+.page-4{
+    height: 75vh;
+    width: 100%;
+    background-image: url("https://www.battlegroundsmobileindia.com/common/img/main/video_bg.jpg");
+    flex-direction: column;
+}    
+.page-4 #one{
+    height: 12vh;
+    width: 30vw;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    font-size: 40px;
+}
+.page-4 #two{
+    height: 40vh;
+    width: 100%;
+    display: flex;
+}
+.card-1{
+    height: 40vh;
+    width: 19%;
+    background-color: #ffffff;
+}
+.card-1 img{
+    height: 25vh;
+    width: 100%;
+}
+.card-1 p{
+    font-size: 17px;
+    font-weight: 500;
+    margin: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.page-4 #three{
+    height: 10vh;
+    width: 7vw;
+}
+.page-4 #three span{
+    height: 7px;
+    width: 7px;
+    border-radius: 50%;
+    background-color: #ffffff80;
+}
+/************ Complete Fourth page ************/
+.page-5{
+    height: 46vh;
+    width: 100%;
+    background-image: url("https://www.battlegroundsmobileindia.com/common/img/main/app_bg.jpg");
+    flex-direction: column;
+}
+.page-5 #one{
+    height: 110px;
+    width: 110px;
+    border-radius: 30px;
+    background-image: url("https://sm.ign.com/t/ign_in/game/b/battlegrou/battlegrounds-mobile-india_ze4x.1200.jpg");
+}
+.page-5 #two{
+    height: 10vh;
+    width: 20vw;
+    color: #333333;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+}
+.page-5 #three{
+    height: 9vh;
+    width: 26vw;
+    display: flex;
+}
+/************ Complete Fifth page ************/
+.footer{
+    height: 16vh;
+    width: 100%;
+    background-color: #000000;
+    flex-direction: column;
+}
+.footer #one{
+    height:2vh;
+    width: 10vw;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHAxBHGnS1unDszFPZ_eHNvSi9_fwK9r7sAA&s");
+}
+.footer #two{
+    height: 3vh;
+    width: 20vw;
+    color: #9b9b9b;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    padding-top: 5px;
+}
+.footer #three{
+    height: 3vh;
+    width: 45vw;
+    color: #9b9b9bc7;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+}
+.footer #three a{
+    color: #9b9b9bc7;
+    text-decoration: none;
+}
+.footer #three a:hover{
+    color: #ffffffdd;
+    cursor: pointer;
+}
